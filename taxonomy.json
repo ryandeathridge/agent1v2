@@ -1,0 +1,377 @@
+{
+  "Mining Services & Contractors": {
+    "Mine Planning & Technical": [
+      "Geological consulting",
+      "Geotechnical services",
+      "Mine planning software",
+      "Survey services"
+    ],
+    "Load & Haul": [
+      "Excavator hire",
+      "Loader hire",
+      "Operator labour",
+      "Truck hire"
+    ],
+    "NaN": [
+      "Blast design services",
+      "Drill rig hire",
+      "Drilling consumables",
+      "Excavator hire",
+      "Explosives & detonators",
+      "Geological consulting",
+      "Geotechnical services",
+      "Loader hire",
+      "Mine planning software",
+      "Operator labour",
+      "Survey services",
+      "Truck hire"
+    ],
+    "Drill & Blast": [
+      "Blast design services",
+      "Drill rig hire",
+      "Drilling consumables",
+      "Explosives & detonators"
+    ]
+  },
+  "Raw Materials & Consumables": {
+    "Tyres & Rubber": [
+      "Conveyor belting",
+      "Haul truck tyres",
+      "Light vehicle tyres",
+      "Rubber lining"
+    ],
+    "Structural Steel & Fabrication": [
+      "Custom fabrication",
+      "Pipe & fittings",
+      "Steel plate",
+      "Structural steel"
+    ],
+    "Grinding Media": [
+      "Rod charge",
+      "SAG mill liners",
+      "Steel balls"
+    ],
+    "Chemical Reagents": [
+      "Ammonia",
+      "Flocculants",
+      "Flotation reagents",
+      "Lime",
+      "Sulphuric acid"
+    ],
+    "NaN": [
+      "Flotation reagents",
+      "Haul truck tyres",
+      "Light vehicle tyres",
+      "Lime",
+      "Pipe & fittings",
+      "Rod charge",
+      "Rubber lining",
+      "SAG mill liners",
+      "Steel balls",
+      "Steel plate",
+      "Sulphuric acid"
+    ]
+  },
+  "Equipment & Parts": {
+    "Fixed Plant": [
+      "Conveyor components",
+      "Crusher parts",
+      "Mill liners",
+      "Pump parts",
+      "Screen media"
+    ],
+    "Electrical & Instrumentation": [
+      "Cables & wiring",
+      "PLCs",
+      "Sensors & instrumentation",
+      "Switchgear",
+      "Transformers"
+    ],
+    "Mobile Equipment": [
+      "Dozer parts",
+      "Excavator parts",
+      "Grader parts",
+      "Haul truck parts",
+      "Light vehicle fleet"
+    ],
+    "NaN": [
+      "Cables & wiring",
+      "Conveyor components",
+      "Crusher parts",
+      "Dozer parts",
+      "Haul truck parts",
+      "Light vehicle fleet",
+      "Mill liners",
+      "Pump parts",
+      "Screen media",
+      "Switchgear",
+      "Transformers"
+    ]
+  },
+  "Maintenance & Repair": {
+    "Building & Civil": [
+      "Building maintenance",
+      "Concrete",
+      "Earthworks",
+      "Road maintenance"
+    ],
+    "Planned Maintenance": [
+      "Condition monitoring",
+      "Lubrication services",
+      "Predictive maintenance",
+      "Shutdown services"
+    ],
+    "NaN": [
+      "Concrete",
+      "Condition monitoring",
+      "Crane hire",
+      "Earthworks",
+      "Emergency repair",
+      "Mechanical contractors",
+      "Predictive maintenance",
+      "Road maintenance",
+      "Shutdown services",
+      "Welding services"
+    ],
+    "Breakdown & Emergency": [
+      "Crane hire",
+      "Emergency repair",
+      "Mechanical contractors",
+      "Welding services"
+    ]
+  },
+  "NaN": {
+    "FIFO & Accommodation": [
+      "Village management"
+    ],
+    "Electricity": [
+      "Renewable PPAs",
+      "Transmission charges"
+    ],
+    "IT & Technology": [
+      "Cloud services",
+      "Hardware"
+    ],
+    "Electrical & Instrumentation": [
+      "PLCs"
+    ],
+    "Road Transport": [],
+    "Contract Labour": [
+      "Semi-skilled operators"
+    ],
+    "Planned Maintenance": [
+      "Condition monitoring"
+    ],
+    "Chemical Reagents": [
+      "Flocculants"
+    ],
+    "Grinding Media": [
+      "Steel balls"
+    ],
+    "Diesel": [
+      "Diesel storage"
+    ],
+    "Drill & Blast": [
+      "Blast design services",
+      "Drill rig hire"
+    ],
+    "Shipping & Port": [
+      "Vessel charter"
+    ],
+    "Recruitment & Training": [],
+    "Load & Haul": [
+      "Excavator hire",
+      "Loader hire"
+    ],
+    "Structural Steel & Fabrication": [
+      "Pipe & fittings",
+      "Structural steel"
+    ],
+    "Mobile Equipment": [
+      "Excavator parts"
+    ],
+    "Fixed Plant": [
+      "Conveyor components"
+    ],
+    "Building & Civil": [],
+    "Mine Planning & Technical": [
+      "Geological consulting"
+    ],
+    "Insurance": [],
+    "NaN": [
+      "Pipe & fittings",
+      "Truck hire"
+    ]
+  },
+  "Professional Services": {
+    "IT & Technology": [
+      "Cloud services",
+      "Cybersecurity",
+      "Hardware",
+      "Network infrastructure",
+      "Software licences"
+    ],
+    "Legal & Advisory": [
+      "Audit services",
+      "Legal counsel",
+      "Management consulting",
+      "Tax advisory"
+    ],
+    "Environmental & Compliance": [
+      "Environmental monitoring",
+      "Rehabilitation services",
+      "Waste management",
+      "Water treatment"
+    ],
+    "NaN": [
+      "Cloud services",
+      "Environmental monitoring",
+      "Hardware",
+      "Legal counsel",
+      "Network infrastructure",
+      "Rehabilitation services",
+      "Software licences",
+      "Tax advisory",
+      "Waste management"
+    ],
+    "Engineering & Design": [
+      "Electrical engineering",
+      "Process engineering",
+      "Project management",
+      "Structural engineering"
+    ]
+  },
+  "People & Labour": {
+    "Recruitment & Training": [
+      "Competency assessments",
+      "Recruitment agencies",
+      "Safety inductions",
+      "Training providers"
+    ],
+    "Contract Labour": [
+      "Semi-skilled operators",
+      "Skilled trades (electrical, mechanical, boilermaking)",
+      "Unskilled labour"
+    ],
+    "FIFO & Accommodation": [
+      "Camp accommodation",
+      "Catering",
+      "Charter flights",
+      "Village management"
+    ],
+    "NaN": [
+      "Camp accommodation",
+      "Catering",
+      "Charter flights",
+      "Safety inductions",
+      "Semi-skilled operators",
+      "Training providers",
+      "Unskilled labour",
+      "Village management"
+    ]
+  },
+  "Energy & Fuel": {
+    "Diesel": [
+      "Bulk diesel delivery",
+      "Diesel storage",
+      "Fuel management systems"
+    ],
+    "Natural Gas": [
+      "Gas processing",
+      "LNG supply",
+      "Pipeline gas"
+    ],
+    "Electricity": [
+      "Grid electricity",
+      "On-site generation",
+      "Renewable PPAs",
+      "Transmission charges"
+    ],
+    "NaN": [
+      "Diesel storage",
+      "Fuel management systems",
+      "Gas processing",
+      "Grid electricity",
+      "LNG supply",
+      "On-site generation",
+      "Pipeline gas",
+      "Renewable PPAs",
+      "Transmission charges"
+    ]
+  },
+  "Transport & Logistics": {
+    "Rail": [
+      "Port handling",
+      "Rail haulage",
+      "Rolling stock maintenance",
+      "Track maintenance"
+    ],
+    "Road Transport": [
+      "Bulk material haulage",
+      "Courier services",
+      "General freight",
+      "Oversize/overmass loads"
+    ],
+    "Shipping & Port": [
+      "Demurrage",
+      "Port fees",
+      "Stevedoring",
+      "Vessel charter"
+    ],
+    "NaN": [
+      "Courier services",
+      "Rail haulage",
+      "Rolling stock maintenance",
+      "Stevedoring"
+    ]
+  },
+  "Facilities & Administration": {
+    "Utilities": [
+      "Internet services",
+      "Sewage",
+      "Telecommunications",
+      "Water supply"
+    ],
+    "Insurance": [
+      "Liability insurance",
+      "Marine cargo",
+      "Property insurance",
+      "Workers comp"
+    ],
+    "Office & Administration": [
+      "Furniture",
+      "Office supplies",
+      "Printing & copying"
+    ],
+    "NaN": [
+      "Internet services",
+      "Liability insurance",
+      "Printing & copying",
+      "Water supply"
+    ]
+  },
+  "Safety & Environment": {
+    "PPE & Safety Equipment": [
+      "Fall protection",
+      "Hard hats & helmets",
+      "Respirators",
+      "Safety boots"
+    ],
+    "Emergency Response": [
+      "Emergency vehicles",
+      "Fire suppression",
+      "First aid supplies"
+    ],
+    "Environmental Management": [
+      "Dust suppression",
+      "Rehabilitation materials"
+    ],
+    "NaN": [
+      "Dust suppression",
+      "Fall protection",
+      "Respirators",
+      "Safety boots",
+      "Tailings management"
+    ]
+  }
+}
